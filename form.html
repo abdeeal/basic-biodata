@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Formulir Pendaftaran Praktikan</title>
+
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      background:  #e8caa0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      min-height: 100dvh;
+      width: 100%;
+      align-items: center;
+    }
+
+    .container {
+      width: 480px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #5a3e1b;
+    }
+
+    form {
+      margin-top: 10px;
+    }
+
+    .form-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    label {
+      width: 130px;
+      color: #333;
+    }
+
+    input[type=text],
+    input[type=password],
+    input[type=email],
+    select,
+    textarea {
+      width: 100%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      transition: 0.2s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #a9743a;
+      outline: none;
+      box-shadow: 0 0 5px rgba(169,116,58,0.5);
+    }
+
+    .checkbox-group,
+    .radio-group {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    textarea {
+      height: 80px;
+      resize: none;
+    }
+
+    .buttons {
+      margin-left: 130px;
+      margin-top: 15px;
+    }
+
+    .buttons button {
+      padding: 6px 14px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-right: 5px;
+      transition: 0.2s;
+    }
+
+    button[type="reset"] {
+      background: #ccc;
+    }
+
+    button[type="submit"] {
+      background: #a9743a;
+      color: white;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Formulir Pendaftaran Praktikan</h2>
+
+    <form>
+
+      <div class="form-row">
+        <label>Nama</label>
+        <input type="text" value="Abdee Alamsyah Noer Siyam">
+      </div>
+
+      <div class="form-row">
+        <label>Username</label>
+        <input type="text" value="2311102247" disabled>
+      </div>
+
+      <div class="form-row">
+        <label>Password</label>
+        <input type="password" value="123456">
+      </div>
+
+      <div class="form-row">
+        <label>Email</label>
+        <input type="email" placeholder="Input Email">
+      </div>
+
+      <div class="form-row">
+        <label>Jenis Kelamin</label>
+        <div class="radio-group">
+          <label><input type="radio" name="jk"> Pria</label>
+          <label><input type="radio" name="jk" checked> Wanita</label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Hobi</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" checked> Renang</label>
+          <label><input type="checkbox"> Bersepeda</label>
+          <label><input type="checkbox" checked> Memancing</label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Jenjang Pendidikan</label>
+        <select>
+          <option>--Pilih--</option>
+          <option>Tamat D3</option>
+          <option>Tamat S1</option>
+          <option>Tamat S2</option>
+          <option>Tamat S3</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label>Kritik & Saran</label>
+        <textarea></textarea>
+      </div>
+
+      <div class="buttons">
+        <button type="reset">Cancel</button>
+        <button type="submit">Submit</button>
+      </div>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
